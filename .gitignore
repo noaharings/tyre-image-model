@@ -1,0 +1,25 @@
+#python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+
+#fastf1 cache
+cache/*
+!cache/.gitkeep
+
+#trained models
+models/*
+!models/.gitkeep
+
+#image data
+Tires_front/*
+Tires_back/*
+!Tires_front/.gitkeep
+!Tires_back/.gitkeep
+
+#system files
+.DS_Store
